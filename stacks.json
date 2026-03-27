@@ -1,0 +1,91 @@
+{
+  "stacks": {
+    "next": {
+      "biomeExtends": "@rightaim/coding-craft/biome/next",
+      "eslintFactory": "next",
+      "requiredPeers": [
+        "@biomejs/biome",
+        "eslint",
+        "typescript-eslint",
+        "@next/eslint-plugin-next"
+      ],
+      "requiredScripts": ["lint", "lint:ci", "typecheck"],
+      "lockedRules": [
+        "noFloatingPromises",
+        "no-floating-promises",
+        "no-misused-promises",
+        "noDebugger",
+        "noFocusedTests",
+        "no-bare-wrapper",
+        "no-mock-only-test",
+        "switch-exhaustiveness-check",
+        "no-unsafe-assignment",
+        "no-unsafe-call",
+        "no-unsafe-member-access",
+        "no-unsafe-return",
+        "no-unsafe-argument",
+        "noUnusedImports"
+      ]
+    },
+    "vite-spa": {
+      "biomeExtends": "@rightaim/coding-craft/biome/vite-spa",
+      "eslintFactory": "viteSpa",
+      "requiredPeers": [
+        "@biomejs/biome",
+        "eslint",
+        "typescript-eslint",
+        "eslint-plugin-react-refresh"
+      ],
+      "requiredScripts": ["lint", "lint:ci", "typecheck"],
+      "lockedRules": [
+        "noFloatingPromises",
+        "no-floating-promises",
+        "no-misused-promises",
+        "noDebugger",
+        "noFocusedTests",
+        "no-bare-wrapper",
+        "no-mock-only-test",
+        "switch-exhaustiveness-check",
+        "no-unsafe-assignment",
+        "no-unsafe-call",
+        "no-unsafe-member-access",
+        "no-unsafe-return",
+        "no-unsafe-argument",
+        "noUnusedImports"
+      ]
+    },
+    "tauri": {
+      "biomeExtends": "@rightaim/coding-craft/biome/tauri",
+      "eslintFactory": "tauri",
+      "requiredPeers": [
+        "@biomejs/biome",
+        "eslint",
+        "typescript-eslint",
+        "eslint-plugin-react-refresh"
+      ],
+      "requiredScripts": ["lint", "lint:ci", "typecheck"],
+      "lockedRules": [
+        "noFloatingPromises",
+        "no-floating-promises",
+        "no-misused-promises",
+        "noDebugger",
+        "noFocusedTests",
+        "no-bare-wrapper",
+        "no-mock-only-test",
+        "switch-exhaustiveness-check",
+        "no-unsafe-assignment",
+        "no-unsafe-call",
+        "no-unsafe-member-access",
+        "no-unsafe-return",
+        "no-unsafe-argument",
+        "noUnusedImports"
+      ]
+    }
+  },
+  "compatibility": {
+    "@biomejs/biome": "^2.0.0",
+    "eslint": "^9.0.0",
+    "typescript-eslint": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
