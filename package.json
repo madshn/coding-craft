@@ -1,0 +1,42 @@
+{
+  "name": "@rightaim/coding-craft",
+  "version": "1.0.0",
+  "description": "Shared code quality tooling for the Right Aim factory — Biome configs, ESLint configs, AI guardrails",
+  "type": "module",
+  "exports": {
+    "./biome/base": "./biome/base.json",
+    "./biome/next": "./biome/next.json",
+    "./biome/vite-spa": "./biome/vite-spa.json",
+    "./biome/tauri": "./biome/tauri.json",
+    "./eslint": "./eslint/index.mjs",
+    "./stacks": "./stacks.json"
+  },
+  "scripts": {
+    "test": "bash scripts/test-fixtures.sh"
+  },
+  "peerDependencies": {
+    "@biomejs/biome": "^2.0.0",
+    "eslint": "^9.0.0",
+    "typescript-eslint": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "eslint-for-ai": "^1.0.12",
+    "eslint-plugin-import-x": "^4.0.0"
+  },
+  "optionalDependencies": {
+    "@next/eslint-plugin-next": "^14.0.0 || ^15.0.0",
+    "eslint-plugin-react-refresh": "^0.4.0"
+  },
+  "files": [
+    "biome/",
+    "eslint/",
+    "stacks.json"
+  ],
+  "keywords": ["eslint", "biome", "lint", "config", "ai", "coding"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madshn/coding-craft.git"
+  }
+}
