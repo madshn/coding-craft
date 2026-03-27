@@ -33,10 +33,17 @@
     "eslint/",
     "stacks.json"
   ],
-  "keywords": ["eslint", "biome", "lint", "config", "ai", "coding"],
+  "keywords": [
+    "eslint",
+    "biome",
+    "lint",
+    "config",
+    "ai",
+    "coding"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/madshn/coding-craft.git"
+    "url": "git+https://github.com/madshn/coding-craft.git"
   }
 }
