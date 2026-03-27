@@ -13,10 +13,10 @@ check() {
   shift
   if "$@" >/dev/null 2>&1; then
     echo -e "  ${GREEN}PASS${NC} $desc"
-    ((PASS++))
+    PASS=$((PASS + 1))
   else
     echo -e "  ${RED}FAIL${NC} $desc"
-    ((FAIL++))
+    FAIL=$((FAIL + 1))
   fi
 }
 
@@ -25,10 +25,10 @@ check_fail() {
   shift
   if "$@" >/dev/null 2>&1; then
     echo -e "  ${RED}FAIL${NC} $desc (expected failure, got success)"
-    ((FAIL++))
+    FAIL=$((FAIL + 1))
   else
     echo -e "  ${GREEN}PASS${NC} $desc"
-    ((PASS++))
+    PASS=$((PASS + 1))
   fi
 }
 
@@ -43,19 +43,19 @@ for fixture in fixtures/*/; do
 
   # Config import works
   check "ESLint config imports" \
-    node -e "import('${fixture}eslint.config.mjs')"
+    node -e "import('./${fixture}eslint.config.mjs')"
 
   # Biome resolves extended config
   check "Biome config resolves" \
-    pnpm biome check --max-diagnostics=0 "${fixture}known-good.ts"
+    bash -c "cd '${fixture}' && pnpm biome check --max-diagnostics=0 known-good.ts"
 
   # Known-good passes Biome
   check "known-good.ts passes Biome" \
-    pnpm biome check "${fixture}known-good.ts"
+    bash -c "cd '${fixture}' && pnpm biome check known-good.ts"
 
   # Known-bad fails Biome
   check_fail "known-bad.ts fails Biome" \
-    pnpm biome check "${fixture}known-bad.ts"
+    bash -c "cd '${fixture}' && pnpm biome check known-bad.ts"
 
   # Known-good passes ESLint
   check "known-good.ts passes ESLint" \

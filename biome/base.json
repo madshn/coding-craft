@@ -1,5 +1,6 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.3.11/schema.json",
+  "root": false,
+  "$schema": "https://biomejs.dev/schemas/2.4.9/schema.json",
   "vcs": {
     "enabled": true,
     "clientKind": "git",
@@ -7,16 +8,17 @@
     "defaultBranch": "main"
   },
   "files": {
-    "ignore": [
-      "**/node_modules/**",
-      "**/dist/**",
-      "**/.next/**",
-      "**/.turbo/**",
-      "**/coverage/**",
-      "**/*.gen.ts",
-      "**/*.generated.ts",
-      "**/payload-types.ts",
-      "**/migrations/**"
+    "includes": [
+      "**",
+      "!**/node_modules/**",
+      "!**/dist/**",
+      "!**/.next/**",
+      "!**/.turbo/**",
+      "!**/coverage/**",
+      "!**/*.gen.ts",
+      "!**/*.generated.ts",
+      "!**/payload-types.ts",
+      "!**/migrations/**"
     ]
   },
   "formatter": {
@@ -74,11 +76,12 @@
         "noConsole": "warn",
         "noExplicitAny": "warn",
         "noDoubleEquals": "error",
-        "noFocusedTests": "error"
+        "noFocusedTests": "error",
+        "noVar": "error",
+        "noImportCycles": "warn"
       },
       "style": {
         "useConst": "error",
-        "noVar": "error",
         "useTemplate": "error",
         "useExportType": "error",
         "useImportType": "error"
@@ -91,8 +94,7 @@
         "noStaticOnlyClass": "warn"
       },
       "nursery": {
-        "noFloatingPromises": "error",
-        "noImportCycles": "warn"
+        "noFloatingPromises": "error"
       }
     }
   },
