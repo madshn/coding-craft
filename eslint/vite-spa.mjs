@@ -14,7 +14,7 @@ export function viteSpaRules() {
     reactRefresh = require('eslint-plugin-react-refresh');
   } catch {
     console.warn(
-      '[@rightaim/coding-craft] eslint-plugin-react-refresh not found. React Refresh rules skipped.',
+      `[@rightaim/coding-craft] eslint-plugin-react-refresh not found (resolved from ${import.meta.url}). React Refresh rules skipped.`,
     );
     return [];
   }

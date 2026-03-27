@@ -14,7 +14,7 @@ export function nextRules() {
     nextPlugin = require('@next/eslint-plugin-next');
   } catch {
     console.warn(
-      '[@rightaim/coding-craft] @next/eslint-plugin-next not found. Next.js rules skipped.',
+      `[@rightaim/coding-craft] @next/eslint-plugin-next not found (resolved from ${import.meta.url}). Next.js rules skipped.`,
     );
     return [];
   }
