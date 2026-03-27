@@ -22,6 +22,7 @@ An npm package (`@rightaim/coding-craft`) providing:
 ```bash
 pnpm install
 pnpm test          # Run fixture tests
+pnpm publish       # Publish to npm
 ```
 
 ## Architecture

@@ -20,7 +20,7 @@ pnpm add -D @rightaim/coding-craft @biomejs/biome eslint typescript-eslint eslin
 **biome.json:**
 ```json
 {
-  "$schema": "https://biomejs.dev/schemas/2.3.11/schema.json",
+  "$schema": "https://biomejs.dev/schemas/latest/schema.json",
   "extends": ["@rightaim/coding-craft/biome/vite-spa"]
 }
 ```
